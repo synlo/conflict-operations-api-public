@@ -35,7 +35,23 @@ The following entries summarize the maintainers’ published observations.
 | **2.4.5 · Vehicles and flight** | Private tests covered a player joining and spawning, driving the M113 and HEMTT, and flying and landing the Mi-1. | The notes identify both the vehicle and the action. Physical console input, cross-platform voice and performance under heavy multiplayer load remained separate questions. |
 | **2.4.12 · AI crews** | The release describes squads recovering usable vehicles while keeping their original crew together and protecting player-owned vehicles and occupied seats. | For a repeat test, watch the eligible crew board a usable vehicle, then check that the same process leaves a player’s occupied vehicle alone. The published notes describe the behavior. This proposed check still needs a run. |
 
-[Read the original release notes for all three versions](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
+[Original Workshop release notes](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
+
+## A release decision you can check for yourself
+
+In Core **2.2.4**, the team moved capture centers and task positions to the command posts at **37 objectives**. Both the PC and headless server builds compiled. Workbench also packaged the change in a separate run. The published record left two questions open. Could a player actually capture the objective at the post? Where did the assigned marker appear in their world view? [Workshop changelog, entry 2.2.4](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
+
+A maintainer picking up that case in a new session has enough information to choose a field test:
+
+1. Record the package version, scenario, platform and one named objective. Version 2.2.4 used an earlier scenario, so a run on a later Everon build needs its own record.
+2. Join as an ordinary player, take the objective task, and note where the assigned marker appears relative to the command post.
+3. Attempt the capture at the post. Record whether ownership changes and whether the marker appeared in the expected place. A pass at one named objective covers that location.
+
+A useful handoff before that test would read, “2.2.4 built for PC and headless and was packaged in Workbench. We still need a player to take the task, compare the marker with the post, and attempt the capture.” This is a proposed replay. The historical result above comes from the release notes.
+
+### Apply the same question to AI flight
+
+Core **2.4.13** describes an ordinary AI pilot taking off and flying a short route in a supported helicopter. For a report about a different helicopter, record the aircraft variant and who occupied the pilot seat. A report about an AI pilot staying on the ground calls for observing that pilot lift off. A report about a human pilot seeing the aircraft stutter calls for observing the human pilot’s view during flight. The two reports can involve the same aircraft and still need different tests. [Workshop changelog, entry 2.4.13](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
 
 ## Following an investigation across sessions
 

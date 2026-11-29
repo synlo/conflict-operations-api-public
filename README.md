@@ -26,7 +26,11 @@ There is also a **26-second M113 simulation**. Switch between the stuck and pass
 
 ## Conflict Operations API and the campaign
 
-The playable Runtime, the private COAPI testing framework and AddonRelay solve different parts of the same problem. Follow a player’s lost-loadout report from a file check to the packaged game, then read what earlier releases actually verified. [Explore the release examples](Docs/CONFLICT_OPERATIONS.md#examples-from-the-public-release-history) A second [hands-on example](Docs/AddonRelay/ADDON_JOIN_EXAMPLE.md) shows how to investigate a client/server addon mismatch with Claude Code or any compatible local MCP client.
+**Conflict Operations Runtime** is the addon players use on Everon. **Conflict Operations API (COAPI)** is the private framework the maintainers use to investigate a report across Workbench, a packaged server and a player client. **AddonRelay** gives other modders a browser workspace and a local companion for investigating their own projects. [Framework guide](Docs/CONFLICT_OPERATIONS.md)
+
+In one release, we moved capture centers and task positions at **37 objectives**. The PC and server builds passed and Workbench produced a package. The next question belonged to a player standing at a command post. *does my marker point here, and can I capture it?* The guide shows what that release established and how another tester could pick up the case. [Read the case](Docs/CONFLICT_OPERATIONS.md#a-release-decision-you-can-check-for-yourself)
+
+To try the diagnostic tools on your own machine, compare two fictional addon lists from a client and server. Change one version and see how the result changes. [Run the addon comparison with a local MCP client](Docs/AddonRelay/ADDON_JOIN_EXAMPLE.md)
 
 We built AddonRelay while maintaining **Conflict Operations**, a public Arma Reforger crossplay campaign on Everon. The release history shows the kinds of questions modders face. Version **2.4.11** added a shuttle’s response to crossing aircraft. Version **2.4.12** addressed what happens to the original crew when an AI squad recovers a vehicle. Both are behaviors a player can observe in a running game. [Read the campaign release history](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
 
