@@ -1,6 +1,30 @@
 # Connect an AI agent
 
-This guide covers the **existing read-only local companion**. It assumes you already obtained a complete, verified companion ZIP. This repository preview does not yet supply the complete framework or a public native execution installer.
+This guide covers the **existing read-only local companion**. The companion and sample are distributed through the project's public downloads page. The native Workbench execution framework has a separate release path.
+
+## Try Northbank with Claude Code
+
+Get the local companion and Northbank sample project from the [public downloads page](https://addonrelay.freeddns.org/downloads). Verify each archive against the [published checksums](https://addonrelay.freeddns.org/downloads/manifest.json) and extract them separately. Locate `companion.mjs` and the Northbank folder containing `Addon.gproj`. Use Node.js 24 or later for companion 0.3.0.
+
+From the Northbank folder on your own computer, run this example with your actual absolute paths. Local scope keeps the registration specific to you and this project. [Claude Code’s MCP setup guide](https://code.claude.com/docs/en/mcp)
+
+```powershell
+claude mcp add --transport stdio --scope local addonrelay -- "C:/Program Files/nodejs/node.exe" "C:/Tools/AddonRelay/companion.mjs" "D:/Mods/Northbank"
+```
+
+Open Claude Code in that folder. Use `/mcp` to check the connection, then try this prompt:
+
+> Use AddonRelay on the Northbank sample. Check Server.json and diagnose boot.log as a server log. Tell me which check passed, the first relevant log line, and what you would need to see after a repair. Leave the files as they are.
+
+With the published **0.3.0** companion and its matching sample, the following results were reproduced over local stdio MCP on November 29, 2026. This is a check of the packaged tools. The phrasing of Claude’s answer can vary.
+
+| Call | Observed result |
+| --- | --- |
+| `check_server_config` on `Server.json` | Returned `ok` for the sample configuration. |
+| `diagnose_log` on `boot.log`, source `server` | Returned `issue` and identified a mission-loading error on line 2. |
+| `find_symbol` for `NorthbankTrainingBeacon` | Located the declaration on line 1 of `Scripts/Beacon.c`. This is a quick way to confirm which project the client can see. |
+
+The sample provides the original failed run. To establish a repair, inspect the mission in the intended package and capture a fresh successful start using that build. The [browser version](https://addonrelay.freeddns.org/workspace?sample=northbank-boot) lets you explore the same failure without installing anything.
 
 ## Connection model
 
