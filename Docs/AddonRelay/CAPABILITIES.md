@@ -1,10 +1,11 @@
 # Capability status
 
-This page distinguishes the existing companion implementation from the planned public framework distribution. Documentation publication does not itself qualify a downloadable release.
+The [public browser workspace](https://addonrelay.freeddns.org/workspace?sample=northbank-boot) and [downloadable diagnostic companion](https://addonrelay.freeddns.org/downloads) are available. The remaining rows identify which parts of the broader framework still need their own public release.
 
 | Capability | Status |
 |---|---|
-| Local stdio MCP connection | Implemented in the existing companion; configure against your supplied artifact. |
+| Browser checks on selected files | Available in the public workspace. The Northbank sample runs without an account. |
+| Local stdio MCP connection | Available in the diagnostic companion. The [Claude Code example](AGENT_GUIDE.md#try-northbank-with-claude-code) includes reference results for version 0.3.0. |
 | Symbol and resource lookup | Implemented read-only tools within the selected project. |
 | Workflow guidance, log/configuration checks, addon-list comparison | Implemented read-only tools with bounded inspection scope. |
 | Local use without an AddonRelay key | Existing diagnostic path; omit legacy hosted settings. |

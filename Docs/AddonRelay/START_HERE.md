@@ -2,9 +2,13 @@
 
 **Connect your agent through the headless local companion. A browser project dashboard is planned for optional visibility on computers and phones; local connection does not require it.**
 
+## Try the public sample
+
+Open the [Northbank failed-boot example](https://addonrelay.freeddns.org/workspace?sample=northbank-boot) in a browser, or follow the [Claude Code walkthrough](AGENT_GUIDE.md#try-northbank-with-claude-code) with the downloadable sample. Both routes show the difference between a valid configuration and a failed mission start.
+
 ## Check availability
 
-The existing companion provides six read-only diagnostic tools. The complete native framework, persistent project Brain and responsive project dashboard remain planned. This repository contains documentation, not a complete framework installer. Use a verified companion artifact and its matching installation record when one has been supplied to you.
+The existing companion provides six read-only diagnostic tools. The complete native framework, persistent project Brain and responsive project dashboard remain planned. This repository contains documentation, not a complete framework installer. Use the [public companion and sample](https://addonrelay.freeddns.org/downloads) with their matching release record.
 
 ## Connect the existing companion
 

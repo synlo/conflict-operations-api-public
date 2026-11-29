@@ -1,39 +1,37 @@
-# AddonRelay
+# AddonRelay for Arma Reforger
 
-**Our vision: Your AI can write the mod. Now let it test the mod.**
+AddonRelay helps mod authors and community server admins answer a familiar question: *my configuration checks out, so why won’t the mission start?* Try a public example in your browser, or connect Claude Code to the same sample on your own computer.
 
-AddonRelay is being developed to connect an AI coding agent to an Arma Reforger project, help it run supported checks, and retain useful findings for the next session. Follow that work from the website on a computer or phone. **This is the planned product: native game testing and the new project dashboard are not announced as publicly available by this page.**
+**[Try the failed-boot example](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)** · **[Connect Claude Code](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)** · **[Read the handbook](https://addonrelay.freeddns.org/docs)**
 
-The browser will be the AddonRelay visual interface for projects, activity, results, connections and usage. A lightweight headless connector will still run on the authorized Workbench host. No separate desktop GUI is required. Experienced developers can use the same supported integration, with a small command-line setup and diagnostics path planned alongside it.
+[![AddonRelay’s Northbank example. A startup error on line 2 identifies a mission header the server could not read.](https://addonrelay.freeddns.org/brand/share-home.jpg)](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)
 
-This is the public documentation and integration home. Implementation source, the detailed development plan, and private project knowledge are maintained separately.
+## Try the Northbank investigation
 
-## Start here
+Northbank is a small fictional addon supplied with the public companion. The browser example runs on the sample files without an account. You can reproduce the same investigation with the downloadable project and a local MCP client.
 
-- [Getting started](Docs/AddonRelay/START_HERE.md): prerequisites and first connection.
-- [Agent integration](Docs/AddonRelay/AGENT_GUIDE.md): the existing companion's invocation and six read-only tools.
-- [Capability status](Docs/AddonRelay/CAPABILITIES.md): what exists and what is planned.
-- [Roadmap](Docs/AddonRelay/ROADMAP.md): the outcomes required for launch.
-- [Documentation index](Docs/AddonRelay/README.md): compatibility, privacy, expert use, and support.
+| Question | What the public sample shows |
+| --- | --- |
+| Is the server configuration valid? | The configuration passes the structural check. It names a mission in the expected format. |
+| Where did startup fail? | Line **2** of the sample startup log reports that the server could not read the mission header. The final line only reports that startup failed. |
+| How would you prove a repair? | Check that the intended mission is in the installed package, then start the same build again. A fresh log that reaches the game with that mission supplies the missing evidence. |
 
-## Current availability
+There is also a **26-second M113 simulation**. Switch between the stuck and passing runs at the same timestamp. In both runs the tracks turn. Watch the hull against the painted start line to see which vehicle actually moved. [Compare the two runs](https://addonrelay.freeddns.org/?run=stall&t=0#northbank-preview)
 
-The existing companion implementation supports local symbol/resource lookup, workflow guidance, log inspection, configuration checks, and addon-list comparison over stdio MCP. It can connect directly to an AI client without opening a product window. Local diagnostic use requires no AddonRelay account or API key.
+## Use it with your own project
 
-Native Workbench execution, interruption recovery, persistent project Brain integration and the responsive project dashboard are planned capabilities of the complete framework product. This repository does not supply that installer or claim those workflows are already qualified for public use. Installation and client support must follow the record for the exact artifact you obtain.
+- **Server admins** can inspect a selected log, check a configuration or compare client and server addon lists in the free browser workspace. [Open the workspace](https://addonrelay.freeddns.org/workspace)
+- **Mod authors** can locate the file that declares a script symbol or references a resource, then check it in the active Workbench project. [Get the companion and sample project](https://addonrelay.freeddns.org/downloads)
+- **Claude Code and other local MCP clients** can use six read-only tools on a project folder you select. Start with Northbank and ask for the exact finding and the next test. [Follow the worked example](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)
 
-The initial native target is Arma Reforger Workbench on Windows. Other Enfusion products need their own compatibility evidence. Bring your own supported AI client and any model access it requires.
+## Where the project comes from
 
-## Planned browser dashboard
+We built AddonRelay while maintaining **Conflict Operations**, a public Arma Reforger crossplay campaign on Everon. The release history shows the kinds of questions modders face. Version **2.4.11** added a shuttle’s response to crossing aircraft. Version **2.4.12** addressed what happens to the original crew when an AI squad recovers a vehicle. Both are behaviors a player can observe in a running game. [Read the campaign release history](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
 
-Sign in from a computer or phone to see explicitly linked projects, agent activity, result scope, last synchronization, connections and AddonRelay credit information. The account plan starts with GitHub sign-in and adds Google as another sign-in option for the same account. These choices remain subject to the account feature's qualification; they are not a claim that public registration is open.
+On November 29, 2026, Bohemia’s Workshop displayed **452 downloads** for the **Conflict Operations Runtime**. Its Everon scenario lists **128 player slots**. These figures describe the game addon and the capacity of its scenario. [Runtime listing](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Everon scenario](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/scenarios)
 
-Humans use account sign-in. Agents use credentials limited to approved projects and actions, without purchase or account-administration permission by default. Local tools remain usable without a dashboard account. A phone displays the linked results; Workbench continues to run on its authorized development host.
+## Availability and contributions
 
-Activity shown in the dashboard covers work reported through supported integrations. It does not imply access to every agent conversation or to an AI provider’s subscription balance. Local activity and paid hosted usage remain distinct. See the [FAQ](Docs/AddonRelay/FAQ.md) and [privacy](Docs/AddonRelay/PRIVACY.md). This is the product direction, not an announcement that the new dashboard or public accounts are live.
+The browser workspace and local diagnostic companion are available today. The broader public integration for native Workbench runs, automated recovery, persistent project knowledge and a linked activity dashboard is on the roadmap. The implementation is maintained privately. This repository publishes the guides, examples and supported integration contract. [Capability status](Docs/AddonRelay/CAPABILITIES.md) · [Roadmap](Docs/AddonRelay/ROADMAP.md) · [Privacy](Docs/AddonRelay/PRIVACY.md) · [Rights notice](NOTICE.md)
 
-## Support and rights
-
-Use [Issues](https://github.com/synlo/conflict-operations-api-public/issues) for public documentation and product questions. Share only reviewed, non-sensitive reproductions. Use the [security policy](SECURITY.md) for security findings.
-
-Local use and basic linked-project monitoring are intended to remain free within the published service limits. The commercial direction is optional prepaid hosted work first, with an optional monthly plan considered later if it provides useful recurring value. No prices, subscriptions or checkout are launched by this documentation. See [commercial direction](Docs/AddonRelay/COMMERCIAL.md). Public visibility does not grant an open-source license; the existing [rights notice](NOTICE.md) applies.
+If an example gives a different result on your setup, include the companion version, the public sample you used, and what you observed. Reviewed examples and documentation corrections are welcome. [Contribute](CONTRIBUTING.md) · [Report a documentation issue](https://github.com/synlo/conflict-operations-api-public/issues) · [Report a security concern](SECURITY.md)
