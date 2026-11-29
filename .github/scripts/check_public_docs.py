@@ -17,10 +17,11 @@ from urllib.parse import unquote, urlsplit
 PAGES = (
     "README", "START_HERE", "AGENT_GUIDE", "DEVELOPERS", "ARCHITECTURE",
     "BRAIN", "ROADMAP", "CAPABILITIES", "COMPATIBILITY", "PRIVACY",
-    "COMMERCIAL", "FAQ",
+    "COMMERCIAL", "FAQ", "ADDON_JOIN_EXAMPLE",
 )
 ALLOWED = {
     "README.md", "AGENTS.md", "CONTRIBUTING.md", "NOTICE.md", "SECURITY.md",
+    "Docs/CONFLICT_OPERATIONS.md",
     ".github/ISSUE_TEMPLATE/bug_report.md",
     ".github/ISSUE_TEMPLATE/feature_request.md",
     ".github/workflows/public-policy.yml",

@@ -1,5 +1,7 @@
 # AddonRelay documentation
 
+Start with the [Conflict Operations project guide](../CONFLICT_OPERATIONS.md) for the campaign and the framework behind AddonRelay. The [Northbank example](AGENT_GUIDE.md#try-northbank-with-claude-code) and [addon join exercise](ADDON_JOIN_EXAMPLE.md) can both be repeated with the released companion.
+
 The planned product connects AI agents to a local project and lets people view approved project activity, results, usage and credits in a browser on a computer or phone. The website is the visual interface; a headless connection still gives the agent access to the authorized Workbench host. No separate desktop GUI is required. This documentation describes the customer interface and its availability. Detailed implementation plans and source are maintained privately.
 
 The account direction starts with GitHub sign-in and adds Google as another option. Local use stays account-optional. Free local tools and basic monitoring come first, followed by optional prepaid hosted work and, if justified by recurring value, an optional monthly plan. These are product decisions, not live account or payment announcements.

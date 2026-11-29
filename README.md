@@ -2,7 +2,7 @@
 
 AddonRelay helps mod authors and community server admins answer a familiar question: *my configuration checks out, so why won’t the mission start?* Try a public example in your browser, or connect Claude Code to the same sample on your own computer.
 
-**[Try the failed-boot example](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)** · **[Connect Claude Code](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)** · **[Read the handbook](https://addonrelay.freeddns.org/docs)**
+**[Try the failed-boot example](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)** · **[Connect Claude Code](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)** · **[Explore Conflict Operations API](Docs/CONFLICT_OPERATIONS.md)** · **[Read the handbook](https://addonrelay.freeddns.org/docs)**
 
 [![AddonRelay’s Northbank example. A startup error on line 2 identifies a mission header the server could not read.](https://addonrelay.freeddns.org/brand/share-home.jpg)](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)
 
@@ -24,7 +24,9 @@ There is also a **26-second M113 simulation**. Switch between the stuck and pass
 - **Mod authors** can locate the file that declares a script symbol or references a resource, then check it in the active Workbench project. [Get the companion and sample project](https://addonrelay.freeddns.org/downloads)
 - **Claude Code and other local MCP clients** can use six read-only tools on a project folder you select. Start with Northbank and ask for the exact finding and the next test. [Follow the worked example](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)
 
-## Where the project comes from
+## Conflict Operations API and the campaign
+
+The playable Runtime, the private COAPI testing framework and AddonRelay solve different parts of the same problem. Follow a player’s lost-loadout report from a file check to the packaged game, then read what earlier releases actually verified. [Explore the release examples](Docs/CONFLICT_OPERATIONS.md#examples-from-the-public-release-history) A second [hands-on example](Docs/AddonRelay/ADDON_JOIN_EXAMPLE.md) shows how to investigate a client/server addon mismatch with Claude Code or any compatible local MCP client.
 
 We built AddonRelay while maintaining **Conflict Operations**, a public Arma Reforger crossplay campaign on Everon. The release history shows the kinds of questions modders face. Version **2.4.11** added a shuttle’s response to crossing aircraft. Version **2.4.12** addressed what happens to the original crew when an AI squad recovers a vehicle. Both are behaviors a player can observe in a running game. [Read the campaign release history](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
 

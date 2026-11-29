@@ -132,6 +132,8 @@ An agent should first identify what the tool actually inspected. It can then for
 
 Static local report records explicitly use `engine-not-tested`. Treat that as part of the result, not text to remove from the summary. A local report is also separate from the planned durable native operation receipt.
 
+For a second worked example, [compare two fictional addon lists](ADDON_JOIN_EXAMPLE.md), then decide what the player still has to test on a real join.
+
 ## Connection troubleshooting
 
 | Symptom | First useful check |
