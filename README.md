@@ -1,43 +1,22 @@
-# AddonRelay for Arma Reforger
+# Conflict Operations
+**Cold War Everon · Arma Reforger · PC, Xbox & PlayStation**
 
-AddonRelay helps mod authors and community server admins answer a familiar question: *my configuration checks out, so why won’t the mission start?* Try a public example in your browser, or connect Claude Code to the same sample on your own computer.
+[Explore AddonRelay](https://addonrelay.freeddns.org/) · [Find the campaign on the Workshop](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Join the community on Discord](https://discord.gg/JhcPQbXdEB)
 
-**[Try the failed-boot example](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)** · **[Connect Claude Code](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)** · **[Explore Conflict Operations API](Docs/CONFLICT_OPERATIONS.md)** · **[Read the handbook](https://addonrelay.freeddns.org/docs)**
+[![Conflict Operations: Cold War Everon. A helicopter flies over the island as a soldier watches from a ridge.](https://ar-gcp-cdn.bistudio.com/image/9dc5/88d9db56ce883629f16b15ecdc4d1928b26d704d3d5ea1d09a0922907f29/29666.jpg)](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C)
 
-[![AddonRelay’s Northbank example. A startup error on line 2 identifies a mission header the server could not read.](https://addonrelay.freeddns.org/brand/share-home.jpg)](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)
+## Everon, 1989
 
-## Try the Northbank investigation
+Pick a side, US or Soviet, and bring a squad. Ride to the next objective in the back of an M113, fly a helicopter in to pick up a stranded crew, or drive the supplies everyone at the front is asking for. Local FIA fighters have their own stake in the island. The campaign brings infantry, armor, aviation, and logistics into the same fight.
 
-Northbank is a small fictional addon supplied with the public companion. The browser example runs on the sample files without an account. You can reproduce the same investigation with the downloadable project and a local MCP client.
+## The framework behind the campaign
 
-| Question | What the public sample shows |
-| --- | --- |
-| Is the server configuration valid? | The configuration passes the structural check. It names a mission in the expected format. |
-| Where did startup fail? | Line **2** of the sample startup log reports that the server could not read the mission header. The final line only reports that startup failed. |
-| How would you prove a repair? | Check that the intended mission is in the installed package, then start the same build again. A fresh log that reaches the game with that mission supplies the missing evidence. |
+When you rejoin the server, are the magazines you packed still in your vest? When a helicopter drops off a squad, do the soldiers make it to their objective? We built **Conflict Operations API** to help us answer questions like those. It lets us take something a player noticed on Everon and see whether a fix holds up in the game.
 
-There is also a **26-second M113 simulation**. Switch between the stuck and passing runs at the same timestamp. In both runs the tracks turn. Watch the hull against the painted start line to see which vehicle actually moved. [Compare the two runs](https://addonrelay.freeddns.org/?run=stall&t=0#northbank-preview)
+We’re working on helicopter crews and what AI squads do after they land. If you’ve flown a transport or ridden in the back, we’d love to hear what you’d want your crew to do next.
 
-## Use it with your own project
+## AddonRelay for modders and server owners
 
-- **Server admins** can inspect a selected log, check a configuration or compare client and server addon lists in the free browser workspace. [Open the workspace](https://addonrelay.freeddns.org/workspace)
-- **Mod authors** can locate the file that declares a script symbol or references a resource, then check it in the active Workbench project. [Get the companion and sample project](https://addonrelay.freeddns.org/downloads)
-- **Claude Code and other local MCP clients** can use six read-only tools on a project folder you select. Start with Northbank and ask for the exact finding and the next test. [Follow the worked example](Docs/AddonRelay/AGENT_GUIDE.md#try-northbank-with-claude-code)
+A mission refuses to start. Everyone updated their mods, but one friend still can’t join. **AddonRelay** helps you find the startup error that matters or spot the addon version that differs between a player and the server. Try the free browser example with a sample mission before bringing your own project. [Try the AddonRelay demo](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)
 
-## Conflict Operations API and the campaign
-
-**Conflict Operations Runtime** is the addon players use on Everon. **Conflict Operations API (COAPI)** is the private framework the maintainers use to investigate a report across Workbench, a packaged server and a player client. **AddonRelay** gives other modders a browser workspace and a local companion for investigating their own projects. [Framework guide](Docs/CONFLICT_OPERATIONS.md)
-
-In one release, we moved capture centers and task positions at **37 objectives**. The PC and server builds passed and Workbench produced a package. The next question belonged to a player standing at a command post. *does my marker point here, and can I capture it?* The guide shows what that release established and how another tester could pick up the case. [Read the case](Docs/CONFLICT_OPERATIONS.md#a-release-decision-you-can-check-for-yourself)
-
-To try the diagnostic tools on your own machine, compare two fictional addon lists from a client and server. Change one version and see how the result changes. [Run the addon comparison with a local MCP client](Docs/AddonRelay/ADDON_JOIN_EXAMPLE.md)
-
-We built AddonRelay while maintaining **Conflict Operations**, a public Arma Reforger crossplay campaign on Everon. The release history shows the kinds of questions modders face. Version **2.4.11** added a shuttle’s response to crossing aircraft. Version **2.4.12** addressed what happens to the original crew when an AI squad recovers a vehicle. Both are behaviors a player can observe in a running game. [Read the campaign release history](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/changelog)
-
-On November 29, 2026, Bohemia’s Workshop displayed **452 downloads** for the **Conflict Operations Runtime**. Its Everon scenario lists **128 player slots**. These figures describe the game addon and the capacity of its scenario. [Runtime listing](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Everon scenario](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C/scenarios)
-
-## Availability and contributions
-
-The browser workspace and local diagnostic companion are available today. The broader public integration for native Workbench runs, automated recovery, persistent project knowledge and a linked activity dashboard is on the roadmap. The implementation is maintained privately. This repository publishes the guides, examples and supported integration contract. [Capability status](Docs/AddonRelay/CAPABILITIES.md) · [Roadmap](Docs/AddonRelay/ROADMAP.md) · [Privacy](Docs/AddonRelay/PRIVACY.md) · [Rights notice](NOTICE.md)
-
-If an example gives a different result on your setup, include the companion version, the public sample you used, and what you observed. Reviewed examples and documentation corrections are welcome. [Contribute](CONTRIBUTING.md) · [Report a documentation issue](https://github.com/synlo/conflict-operations-api-public/issues) · [Report a security concern](SECURITY.md)
+**Got a question, a bug report, or an idea for Everon?** Message **`@ohhsyn`** on Discord, or drop into the [Conflict Operations community](https://discord.gg/JhcPQbXdEB).

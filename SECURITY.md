@@ -1,9 +1,5 @@
-# Security policy
+# Reporting a security concern
 
-Do not open a public issue containing a credential, private endpoint, personal identifier, server configuration, log excerpt, or reproduction artifact with operational data.
+Please use [GitHub’s private reporting page](https://github.com/synlo/conflict-operations-api-public/security/advisories/new) if available, or message `@ohhsyn` privately on Discord to arrange a report.
 
-Use the repository's private security-advisory channel for a suspected vulnerability: <https://github.com/synlo/conflict-operations-api-public/security/advisories/new>.
-
-Reports should identify the affected public commit, file, and behavior without including secret values. The maintainers may request a sanitized reproducer through the advisory.
-
-The public documentation workflow has no live deployment authority. A change that introduces repository secrets, self-hosted runners, environments, deployment commands, provider access, or server-control commands is a security defect.
+Start with a short description of what you observed. Keep sensitive details, account information, and private files out of public issues or attachments.
