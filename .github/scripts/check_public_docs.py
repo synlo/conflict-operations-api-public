@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check this documentation-only tree with the Python standard library.
+"""Check the approved public showcase with the Python standard library.
 
 The disclosure checks cover selected common mistakes, not every sensitive value.
 Passing this script does not replace a review of material intended for publication.
@@ -7,6 +7,7 @@ Only tracked files are checked; local Git metadata and scratch files are ignored
 """
 
 import argparse
+import hashlib
 import ipaddress
 from pathlib import Path
 import re
@@ -14,7 +15,14 @@ import subprocess
 from urllib.parse import unquote, urlsplit
 
 
+ARTWORK = {
+    "assets/conflict-operations-everon.png": (
+        2283303, "fd626237381f5693b3a75c7cf954f5c7ace338ae34ac2af2dcded31bfaaed1c1",
+    ),
+}
+
 ALLOWED = {
+    *ARTWORK,
     "README.md", "AGENTS.md", "CONTRIBUTING.md", "NOTICE.md", "SECURITY.md",
     ".github/ISSUE_TEMPLATE/bug_report.md",
     ".github/ISSUE_TEMPLATE/feature_request.md",
@@ -151,6 +159,15 @@ def check(root):
         if not path.is_file() or not path.resolve().is_relative_to(root):
             errors.append(f"{name}: missing or out-of-root tracked file")
             continue
+        if name in ARTWORK:
+            expected_size, expected_hash = ARTWORK[name]
+            if path.stat().st_size != expected_size:
+                errors.append(f"{name}: unapproved artwork size")
+                continue
+            data = path.read_bytes()
+            if not data.startswith(b"\x89PNG\r\n\x1a\n") or hashlib.sha256(data).hexdigest() != expected_hash:
+                errors.append(f"{name}: unapproved artwork content")
+            continue
         if path.stat().st_size > MAX_FILE_BYTES:
             errors.append(f"{name}: file exceeds documentation size limit")
             continue
@@ -179,7 +196,7 @@ def main():
         for error in errors:
             print(f"- {error}")
         return 1
-    print(f"PASS: {len(ALLOWED)} tracked documentation files; boundary, relative links and selected disclosure checks")
+    print(f"PASS: {len(ALLOWED)} approved public files; boundary, links, artwork and selected disclosure checks")
     return 0
 
 

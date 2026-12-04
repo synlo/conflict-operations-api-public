@@ -1,22 +1,41 @@
-# Conflict Operations
-**Cold War Everon · Arma Reforger · PC, Xbox & PlayStation**
+# Conflict Operations API
 
-[Explore AddonRelay](https://addonrelay.freeddns.org/) · [Find the campaign on the Workshop](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Join the community on Discord](https://discord.gg/JhcPQbXdEB)
+![Conflict Operations · Cold War Everon — campaign artwork](assets/conflict-operations-everon.png)
 
-[![Conflict Operations: Cold War Everon. A helicopter flies over the island as a soldier watches from a ridge.](https://ar-gcp-cdn.bistudio.com/image/9dc5/88d9db56ce883629f16b15ecdc4d1928b26d704d3d5ea1d09a0922907f29/29666.jpg)](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C)
+**A living battlefield. A Cold War campaign. A community that shapes what comes next.**
 
-## Everon, 1989
+[Play on Everon](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Join our Discord](https://discord.gg/JhcPQbXdEB) · [Explore AddonRelay](https://addonrelay.freeddns.org/)
 
-Pick a side, US or Soviet, and bring a squad. Ride to the next objective in the back of an M113, fly a helicopter in to pick up a stranded crew, or drive the supplies everyone at the front is asking for. Local FIA fighters have their own stake in the island. The campaign brings infantry, armor, aviation, and logistics into the same fight.
+---
 
-## The framework behind the campaign
+## Conflict Operations
 
-When you rejoin the server, are the magazines you packed still in your vest? When a helicopter drops off a squad, do the soldiers make it to their objective? We built **Conflict Operations API** to help us answer questions like those. It lets us take something a player noticed on Everon and see whether a fix holds up in the game.
+Experience a persistent Cold War campaign on Everon, built for PC, Xbox and PlayStation crossplay. Fight for the US or Soviet faction in a world where infantry, armor, aviation and logistics all matter.
 
-We’re working on helicopter crews and what AI squads do after they land. If you’ve flown a transport or ridden in the back, we’d love to hear what you’d want your crew to do next.
+**128 slots. One evolving battlefield.**
 
-## AddonRelay for modders and server owners
+Conflict Operations API is the technology behind our vision for a more cohesive multiplayer experience. Our focus is believable gameplay, dependable progression, responsive AI and a world that feels alive.
 
-A mission refuses to start. Everyone updated their mods, but one friend still can’t join. **AddonRelay** helps you find the startup error that matters or spot the addon version that differs between a player and the server. Try the free browser example with a sample mission before bringing your own project. [Try the AddonRelay demo](https://addonrelay.freeddns.org/workspace?sample=northbank-boot)
+## What's next
 
-**Got a question, a bug report, or an idea for Everon?** Message **`@ohhsyn`** on Discord, or drop into the [Conflict Operations community](https://discord.gg/JhcPQbXdEB).
+Imagine a battlefield that doesn't wait for you. Aircraft overhead, convoys on the roads, reinforcements arriving and a campaign that evolves around your squad.
+
+We're developing the next chapter of Conflict Operations. Follow the community for previews and release announcements.
+
+## AddonRelay
+
+Built for creators who want to spend more time making things and less time troubleshooting. Explore our public diagnostic tools and discover a simpler way to investigate mod and server issues.
+
+[Visit the website](https://addonrelay.freeddns.org/)
+
+## Join the community
+
+Have an idea, a question, or want to get involved?
+
+- **Discord:** [Conflict Operations community](https://discord.gg/JhcPQbXdEB)
+- **Contact:** `@ohhsyn`
+- **Workshop:** [Conflict Operations Runtime](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C)
+
+This repository is the public project showcase. Implementation source and internal development materials are maintained privately. See our [rights notice](NOTICE.md) and [support information](CONTRIBUTING.md).
+
+*The battlefield is only the beginning.*
