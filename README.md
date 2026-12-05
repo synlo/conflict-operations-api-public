@@ -1,41 +1,40 @@
 # Conflict Operations API
 
-![Conflict Operations · Cold War Everon — campaign artwork](assets/conflict-operations-everon.png)
+Conflict Operations API is the framework behind our persistent Cold War campaign on Everon for **Arma Reforger**. Up to 128 players on PC, Xbox and PlayStation can fight for the US or Soviet side. Infantry, armor, aviation and the crews bringing up supplies all share the same battlefield.
 
-**A living battlefield. A Cold War campaign. A community that shapes what comes next.**
+[Play on Everon](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Try the supply run](#try-the-supply-run) · [Join the Discord](https://discord.gg/JhcPQbXdEB)
 
-[Play on Everon](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C) · [Join our Discord](https://discord.gg/JhcPQbXdEB) · [Explore AddonRelay](https://addonrelay.freeddns.org/)
+![Conflict Operations campaign artwork for Cold War Everon](assets/conflict-operations-everon.png)
 
----
+## Try the supply run
 
-## Conflict Operations
+Two trucks reach Morton. The first driver radios in twice. **How many crates does the depot actually have?**
 
-Experience a persistent Cold War campaign on Everon, built for PC, Xbox and PlayStation crossplay. Fight for the US or Soviet faction in a world where infantry, armor, aviation and logistics all matter.
+This fictional example starts the depot with 10 crates. The first truck brings 8 and the next brings 4. Each delivery gets a receipt ID. A second call with the same ID and count adds nothing. If the driver reports a different count for an existing receipt, the example flags the discrepancy and keeps the original entry.
 
-**128 slots. One evolving battlefield.**
+From the repository folder, run this with Python 3.9 or newer. The example works offline and uses only Python's standard library.
 
-Conflict Operations API is the technology behind our vision for a more cohesive multiplayer experience. Our focus is believable gameplay, dependable progression, responsive AI and a world that feels alive.
+```sh
+python3 examples/supply_receipts.py
+```
 
-## What's next
+```text
+Morton depot opens with 10 crates.
+RUN-01 | received 8 crates | 18 in stock
+RUN-01 | repeat report | 18 in stock
+RUN-02 | received 4 crates | 22 in stock
+```
 
-Imagine a battlefield that doesn't wait for you. Aircraft overhead, convoys on the roads, reinforcements arriving and a campaign that evolves around your squad.
+**Try one change.** In `reports`, give the second entry the ID `RUN-03` and run it again. Now the second call represents a separate delivery of 8 crates, and the depot finishes with **30**. The example keeps its receipts in memory for one run. [Read the complete example](examples/supply_receipts.py).
 
-We're developing the next chapter of Conflict Operations. Follow the community for previews and release announcements.
+## On the horizon
 
-## AddonRelay
+Convoys on the roads, aircraft overhead and reinforcements arriving while your squad is already out on an objective. That's the next chapter we're building for Everon. We share previews and release announcements in the [community Discord](https://discord.gg/JhcPQbXdEB).
 
-Built for creators who want to spend more time making things and less time troubleshooting. Explore our public diagnostic tools and discover a simpler way to investigate mod and server issues.
+## For mod authors and server owners
 
-[Visit the website](https://addonrelay.freeddns.org/)
+If you're trying to figure out why a mod or a server is misbehaving, AddonRelay is our public collection of diagnostic tools. [Explore AddonRelay](https://addonrelay.freeddns.org/).
 
-## Join the community
+For campaign ideas or questions, find `@ohhsyn` on Discord. See [community feedback](CONTRIBUTING.md) for bug reports and showcase corrections.
 
-Have an idea, a question, or want to get involved?
-
-- **Discord:** [Conflict Operations community](https://discord.gg/JhcPQbXdEB)
-- **Contact:** `@ohhsyn`
-- **Workshop:** [Conflict Operations Runtime](https://reforger.armaplatform.com/workshop/214D2C8E8B057F3C)
-
-This repository is the public project showcase. Implementation source and internal development materials are maintained privately. See our [rights notice](NOTICE.md) and [support information](CONTRIBUTING.md).
-
-*The battlefield is only the beginning.*
+This repository contains the public showcase and the standalone teaching example. The campaign framework is developed privately. [Rights notice](NOTICE.md).
